@@ -1,6 +1,6 @@
 ---
-title: "Regulatory Watch"
-subtitle: "Swiss and EU electricity regulation and climate policy, every Monday"
+title: "Monitoring Monday"
+subtitle: "Swiss & EU electricity markets and climate policy, every Monday"
 listing:
   contents: "20*.qmd"
   sort: "date desc"

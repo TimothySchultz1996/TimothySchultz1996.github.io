@@ -9,7 +9,7 @@ website:
     right:
       - text: "Posts"
         href: index.qmd
-      - text: "Regulatory Watch"
+      - text: "Monitoring Monday"
         href: watch/index.qmd
       - about.qmd
       - icon: github

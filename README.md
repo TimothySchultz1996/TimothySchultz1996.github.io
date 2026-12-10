@@ -17,6 +17,6 @@ pip install -r requirements.txt
 quarto preview
 ```
 
-## Regulatory Watch
+## Monitoring Monday
 
-Weekly issues live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.
+Weekly issues of Monitoring Monday (the regulatory watch) live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.
