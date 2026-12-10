@@ -2,8 +2,8 @@ project:
   type: website
 
 website:
-  title: "Timothy Schultz"
-  description: "Notes on the economics of energy modelling"
+  title: "Sunny Horizon"
+  description: "The economic modelling of future energy"
   site-url: "https://timothyschultz1996.github.io"
   navbar:
     right:
@@ -15,7 +15,7 @@ website:
       - icon: rss
         href: index.xml
   page-footer:
-    center: "© 2026 Timothy Schultz · Built with Quarto"
+    center: "Sunny Horizon · © 2026 Timothy Schultz"
 
 format:
   html:

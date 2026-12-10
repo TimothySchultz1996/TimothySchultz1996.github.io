@@ -1,5 +1,6 @@
 ---
-title: "Notes on the economics of energy modelling"
+title: "Sunny Horizon"
+subtitle: "The economic modelling of future energy"
 listing:
   contents: posts
   sort: "date desc"

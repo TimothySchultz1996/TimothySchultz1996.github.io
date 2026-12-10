@@ -1,6 +1,6 @@
 # timothyschultz1996.github.io
 
-Source for my blog on the economics of energy modelling, built with [Quarto](https://quarto.org) and published to GitHub Pages.
+Source for Sunny Horizon, my blog on the economic modelling of future energy, built with [Quarto](https://quarto.org) and published to GitHub Pages.
 
 ## Write a post
 
