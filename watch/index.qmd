@@ -1,0 +1,18 @@
+---
+title: "Regulatory Watch"
+subtitle: "Swiss and EU electricity regulation and climate policy, every Monday"
+listing:
+  contents: "20*.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+A weekly digest of what moved in Swiss and European electricity regulation, with a line of climate policy where it matters for the power sector. Each item links to its source and notes why it matters from an economic point of view.
+
+Sources include ElCom, the Swiss Federal Office of Energy, Swissgrid, the Federal Parliament, the European Commission, ACER and ENTSO-E, alongside specialist and general press. Subscribe via the RSS feed above. The first issue appears on Monday 14 December 2026.

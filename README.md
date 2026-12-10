@@ -16,3 +16,7 @@ Posts with Python code are executed at render time. `freeze: auto` stores result
 pip install -r requirements.txt
 quarto preview
 ```
+
+## Regulatory Watch
+
+Weekly issues live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.
