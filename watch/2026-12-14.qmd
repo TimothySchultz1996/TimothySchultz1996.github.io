@@ -1,0 +1,34 @@
+---
+title: "Monitoring Monday — Week 51, 2026"
+date: 2026-12-14
+description: "EU energy ministers agree their line on network charges; MEPs back an ETS reform compromise; the Swiss–EU electricity agreement waits until 2027"
+---
+
+A quieter week after the Council of States' vote. In Brussels, energy ministers settled their position on how electricity grids are paid for, and the Commission returned its verdicts on national electricity crisis plans. On the climate side, the European Parliament's environment committee backed a compromise on reforming the Emissions Trading System, while in Bern it became clear that the electricity agreement will not return to Parliament before 2027.
+
+## Electricity markets
+
+**EU energy ministers agree their position on network charges**
+On 10 December the Council adopted its negotiating mandate on the proposed regulation on electricity network charges, which make up roughly a quarter of household bills. Ministers backed comparable tariff publication via an ACER template, smart-meter targets of 50% of final customers by 2030 and 75% by 2033, and the option to move grid connections from first-come, first-served to first-ready, first-served. They dropped the Commission's electricity taxation measures, replacing them with a general obligation to encourage electrification.
+*Why it matters:* Network tariffs are the part of the retail price that regulation, not the wholesale market, sets, so their design decides how much of the system's fixed costs fall on flexible versus inflexible users. Removing the tax lever leaves the electricity-to-gas price ratio, a key driver of heat-pump and EV uptake, largely in national hands. [Council of the EU](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/)
+
+**Commission assesses national electricity crisis plans (EU)**
+On 9 December the Commission published its opinions on the risk-preparedness plans that member states must update every four years. It focused on whether planned measures are adequate and on cross-border effects, stressing that one country's crisis measures should not undermine supply in its neighbours. Governments have three months to amend their plans or explain why they disagree.
+*Why it matters:* In a tight winter, unilateral export restrictions are the main channel through which a neighbour's shortage becomes Switzerland's. Without the electricity agreement, Switzerland is outside this coordination framework, so how strictly the EU enforces solidarity among its own members is a useful signal of what non-members can expect. [European Commission](https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en)
+
+**Swiss–EU electricity agreement: no National Council vote before 2027**
+*Update since last week:* After the Council of States' rejection on 7 December, the National Council will not deal with the electricity agreement until 2027. During the winter session it is debating the other parts of the Bilateral III package, and a popular vote on the package is now expected in 2028 at the earliest.
+*Why it matters:* At least another winter will pass without guaranteed access to EU market coupling and balancing platforms. Market participants and forecasters should keep treating Swiss cross-border capacity as subject to political, not only technical, limits. [Republik](https://www.republik.ch/2026/12/10/chiesa-zieht-in-den-bundesrat-ein-staenderat-lehnt-strom-abkommen-ab-und-eine-bundes-richterin-wird-nicht-wieder-gewaehlt)
+
+## Climate policy
+
+**European Parliament committee backs ETS reform compromise**
+The environment committee endorsed a cross-party deal on the post-2030 Emissions Trading System. It sets a slightly steeper cap reduction than the Commission proposed (3.8% a year from 2031), cuts the allowance for international credits from 260 million to 140 million for 2036–2040, keeps more free allocation for heavy industry, and requires member states to earmark at least 75% of ETS revenue for decarbonisation. Around 60 centre-right MEPs oppose the text, so the plenary vote could slip.
+*Why it matters:* A tighter cap with fewer offsets supports the carbon price, which feeds directly into the marginal cost of gas-fired generation and hence into power prices in neighbouring markets that Swiss prices track. Generous free allocation for industry does not shelter the power sector, which has largely had to buy its allowances since 2013. Environment ministers were due to seek a Council position on 11 December. [Euronews](https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion)
+
+## Coming up
+
+- **European Parliament** plenary vote on the ETS reform, scheduled for 15 December (could be delayed).
+- **Trilogues** on the ETS can start once the Council and Parliament both have a mandate.
+- **Network charges regulation:** the incoming Lithuanian presidency will negotiate with Parliament once MEPs adopt their position.
+- **National Council** takes up the electricity agreement in 2027.
