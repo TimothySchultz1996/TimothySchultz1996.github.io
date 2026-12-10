@@ -1,0 +1,32 @@
+---
+title: "Regulatory Watch — Week 50, 2026"
+date: 2026-12-10
+description: "Council of States sinks the Swiss–EU electricity agreement; Axpo's drought-hit results; EU ETS reform heads to the Council"
+---
+
+The first issue of the Regulatory Watch covers 7 to 10 December. A heavy week for Switzerland: the upper house voted down the electricity agreement with the EU by two votes, and Axpo's annual results showed what a dry year does to a hydro-heavy generator. On the EU side, attention turns to the Council's position on reforming the Emissions Trading System.
+
+## Switzerland
+
+**Council of States rejects the Swiss–EU electricity agreement**
+On 7 December the upper house declined to take up the federal decree approving the agreement, by 21 votes to 19 with 5 abstentions, after earlier voting 23 to 20 to open the debate. Concerns over sovereignty, especially control of hydropower, swung members from mountain cantons. The bill now moves to the National Council.
+*Why it matters:* Without the agreement, Switzerland stays outside EU market coupling and its import capacity in winter is not legally guaranteed. Full retail market opening, which the agreement would have required, is also off the table for now. Expect this to dominate Swiss energy policy into 2027. [cash.ch](https://www.cash.ch/news/nach-stundenlanger-debatte-standerat-lehnt-stromabkommen-ab-991063)
+
+**Axpo reports a difficult year: drought, nuclear and solar setbacks**
+Switzerland's largest utility published its 2025/26 results on 9 December. Ahead of the results, its finance chief said drought had cut hydropower output by about 1.4 TWh, while the Gösgen nuclear plant produced about 1.5 TWh less than usual, and warned that supply is more fragile this winter because of cold weather and below-average storage.
+*Why it matters:* Weather shocks hit Swiss supply through two channels at once, lower hydro output and higher winter demand. This is the residual-load problem in practice: a dry year pushes Switzerland further into winter imports, just as the agreement that would secure them has stalled. [blue News](https://www.bluewin.ch/en/news/axpo-warns-of-increased-vulnerability-in-the-energy-supply-this-winter-li.3687998)
+
+**Heat and drought put Swiss renewables to the test**
+A Swissinfo analysis of 8 December looks at how climate change affects Swiss generation. Reservoirs were about 15% below their ten-year average at the end of July 2026, while an unusually sunny summer lifted solar output.
+*Why it matters:* Hydro and solar move in opposite directions in hot, dry years, which partly hedges summer output but not winter. For forecasting, it argues for weather-conditioned scenarios instead of fixed generation profiles. [Swissinfo](https://www.swissinfo.ch/eng/energy-transition/too-hot-for-solar-and-too-dry-for-hydropower-climate-change-puts-renewable-energy-to-the-test/92498579)
+
+## Climate policy
+
+**EU ETS reform: Council position expected on 11 December**
+Member states are scheduled to settle their position on the review of the EU Emissions Trading System. Trilogue negotiations with Parliament and the Commission can start only once both co-legislators have a mandate.
+*Why it matters:* The ETS price feeds straight into the marginal cost of gas-fired plants, which often set the price in neighbouring markets, and Swiss wholesale prices follow those markets closely. Delay or dilution of the reform would add volatility to carbon and therefore power prices. [ABN AMRO](https://www.abnamro.com/research/en/our-research/carbon-market-watch-carbon-prices-climb-as-policy-reforms-take-shape)
+
+## Coming up
+
+- **National Council** takes up the electricity agreement after the Council of States' rejection.
+- **EU Council** position on the ETS review, and the start of trilogues if Parliament is also ready.
