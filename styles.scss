@@ -1,0 +1,26 @@
+/*-- scss:defaults --*/
+// Swiss-style palette: blues and oranges, gray as neutral
+$blue:   #1f4e79;
+$orange: #d9822b;
+$gray:   #6b6b6b;
+
+$primary: $blue;
+$link-color: $blue;
+$body-color: #222222;
+$navbar-bg: #ffffff;
+$navbar-fg: $blue;
+$navbar-hl: $orange;
+$code-color: $blue;
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+
+h1, h2, h3, .navbar-brand, .listing-title {
+  font-family: $font-family-sans-serif;
+  font-weight: 600;
+}
+.navbar { border-bottom: 1px solid #e5e5e5; }
+a:hover { color: $orange; }
+.quarto-title-meta, .listing-date, .listing-reading-time { color: $gray; }
+.listing-category { border-color: $gray; color: $gray; }

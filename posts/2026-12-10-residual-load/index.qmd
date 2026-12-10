@@ -1,0 +1,78 @@
+---
+title: "Residual load: the quantity that actually matters"
+subtitle: "Why forecasting demand is no longer enough once rooftop solar arrives"
+date: 2026-12-10
+categories: [forecasting, solar, electricity markets]
+jupyter: python3
+---
+
+Electricity forecasting used to mean one thing: predicting how much power consumers would draw. With large amounts of rooftop solar, that number stops being the one that matters for the rest of the system. What dispatchable plants, storage and imports have to cover is the demand that solar does *not* meet.
+
+## Definition
+
+Let $L_t$ be total load in hour $t$ and $S_t$ the output of solar generation. Residual load is
+
+$$
+R_t = L_t - S_t .
+$$
+
+When wind matters too, the same logic extends to all variable renewables:
+
+$$
+R_t = L_t - \sum_{k \in \mathcal{V}} G_{k,t},
+$$
+
+where $\mathcal{V}$ is the set of variable sources and $G_{k,t}$ is the output of source $k$ in hour $t$.
+
+## Why it changes the forecasting problem
+
+Residual load inherits uncertainty from both terms. If load and solar forecast errors are $\varepsilon^L_t$ and $\varepsilon^S_t$, the error on residual load has variance
+
+$$
+\operatorname{Var}\!\left(\varepsilon^R_t\right) = \operatorname{Var}\!\left(\varepsilon^L_t\right) + \operatorname{Var}\!\left(\varepsilon^S_t\right) - 2\operatorname{Cov}\!\left(\varepsilon^L_t, \varepsilon^S_t\right).
+$$
+
+Around midday the solar term dominates, so a forecaster who models load well but treats solar as an afterthought will make the largest errors exactly when the system is most exposed.
+
+## An illustration
+
+The figure below uses **stylised, synthetic data**: a typical summer weekday load profile and a clear-sky solar curve, scaled for illustration. It is not Swiss data. The shape is the point: solar carves a trough into the middle of the day, and the evening ramp steepens.
+
+```{python}
+#| label: fig-residual
+#| fig-cap: "Stylised summer weekday: load, solar output and residual load (synthetic data)."
+import numpy as np
+import matplotlib.pyplot as plt
+
+BLUE, ORANGE, GRAY = "#1f4e79", "#d9822b", "#6b6b6b"
+
+hours = np.arange(0, 24, 0.25)
+load = (6.0
+        + 1.2 * np.exp(-((hours - 8.5) / 2.2) ** 2)
+        + 1.5 * np.exp(-((hours - 18.5) / 2.5) ** 2)
+        + 0.8 * np.exp(-((hours - 12.5) / 3.0) ** 2))
+solar = np.clip(4.0 * np.sin(np.pi * (hours - 6) / 15), 0, None)
+residual = load - solar
+
+fig, ax = plt.subplots(figsize=(8, 4.2))
+ax.plot(hours, load, color=GRAY, lw=2, label="Load $L_t$")
+ax.fill_between(hours, residual, load, color=ORANGE, alpha=0.25, lw=0)
+ax.plot(hours, solar, color=ORANGE, lw=2, label="Solar $S_t$")
+ax.plot(hours, residual, color=BLUE, lw=2.5, label="Residual load $R_t$")
+
+ax.set_xlim(0, 23.75)
+ax.set_xticks(range(0, 25, 3))
+ax.set_xlabel("Hour of day")
+ax.set_ylabel("GW (illustrative)")
+for side in ("top", "right"):
+    ax.spines[side].set_visible(False)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=3)
+plt.tight_layout()
+plt.show()
+```
+
+Two features stand out. The midday trough in residual load lowers the price that marginal plants can earn in those hours. And the late-afternoon ramp, as solar fades while demand climbs, is what flexible capacity has to be sized for.
+
+## What comes next
+
+Later posts will look at how to forecast $R_t$ directly versus forecasting $L_t$ and $S_t$ separately and subtracting, and at what Swiss data say about the size of the midday trough.

@@ -1,0 +1,12 @@
+---
+title: "About"
+toc: false
+---
+
+I'm Timothy Schultz, an MSc student in Applied Economics at the University of Neuchâtel, on the sustainability track. My work centres on the economic modelling of energy and environmental phenomena, with a focus on time-series methods. My master's thesis forecasts Swiss electricity load under electrification and rooftop solar.
+
+This blog is where I work through ideas in energy economics and modelling: forecasting, market design, and how policy shapes the electricity system. Posts mix explanation with code you can run.
+
+Before economics, I worked in banking regulatory compliance in Luxembourg and France.
+
+Code for this site and its posts: [github.com/TimothySchultz1996](https://github.com/TimothySchultz1996).
