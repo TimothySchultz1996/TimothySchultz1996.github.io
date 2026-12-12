@@ -17,7 +17,7 @@ listing:
     contents: posts
     type: grid
     grid-columns: 3
-    max-items: 3
+    page-size: 12
     sort: "date desc"
     fields: [image, date, title, subtitle, categories, reading-time]
     categories: false
