@@ -1,12 +1,16 @@
 /*-- scss:defaults --*/
-// Swiss-style palette: blues and oranges, gray as neutral
-$blue:   #1f4e79;
-$orange: #d9822b;
-$gray:   #6b6b6b;
+// Sunny Horizon palette: orange leads, blue anchors, gray is neutral
+$orange:      #d9822b;
+$orange-dark: #b5641a;   // text-safe orange for links on white
+$orange-soft: #fdf1e3;
+$blue:        #1f4e79;
+$gray:        #6b6b6b;
 
-$primary: $blue;
-$link-color: $blue;
+$primary: $orange;
+$secondary: $blue;
+$link-color: $orange-dark;
 $body-color: #222222;
+$headings-color: $blue;
 $navbar-bg: #ffffff;
 $navbar-fg: $blue;
 $navbar-hl: $orange;
@@ -14,13 +18,56 @@ $code-color: $blue;
 $font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
 
-h1, h2, h3, .navbar-brand, .listing-title {
+h1, h2, h3, .navbar-brand, .listing-title, .card-title {
   font-family: $font-family-sans-serif;
   font-weight: 600;
 }
-.navbar { border-bottom: 1px solid #e5e5e5; }
+.navbar { border-bottom: 3px solid $orange; }
+.navbar-logo { max-height: 30px; }
 a:hover { color: $orange; }
 .quarto-title-meta, .listing-date, .listing-reading-time { color: $gray; }
 .listing-category { border-color: $gray; color: $gray; }
+
+/* ---------- Homepage hero ---------- */
+.sh-hero {
+  text-align: center;
+  padding: 1.5rem 1rem 2.5rem;
+  margin: 0 auto 1.5rem;
+  max-width: 900px;
+  background: linear-gradient(180deg, #ffffff 0%, $orange-soft 100%);
+  border-radius: 12px;
+}
+.sh-hero-sun { width: min(560px, 100%); height: auto; display: block; margin: 0 auto; }
+.sh-hero-title { font-size: 2.8rem; font-weight: 700; color: $blue; margin: 0.6rem 0 0.2rem; }
+.sh-hero-tagline { font-size: 1.25rem; color: $orange-dark; font-weight: 600; margin-bottom: 0.6rem; font-family: $font-family-sans-serif; }
+.sh-hero-intro { color: $gray; max-width: 560px; margin: 0 auto 1.2rem; }
+.sh-hero-links { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
+.sh-btn {
+  font-family: $font-family-sans-serif; font-weight: 600;
+  padding: 0.55rem 1.2rem; border-radius: 999px;
+  border: 2px solid $orange; color: $orange-dark; text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.sh-btn:hover { background: $orange; color: #fff; }
+.sh-btn-primary { background: $orange; color: #fff; }
+.sh-btn-primary:hover { background: $orange-dark; border-color: $orange-dark; }
+
+/* Gentle pulse of the rays (off for users who prefer reduced motion) */
+.sh-rays { transform-origin: 300px 160px; animation: sh-pulse 6s ease-in-out infinite; }
+@keyframes sh-pulse {
+  0%, 100% { opacity: 0.85; transform: scale(1); }
+  50%      { opacity: 1;    transform: scale(1.04); }
+}
+@media (prefers-reduced-motion: reduce) { .sh-rays { animation: none; } }
+
+/* ---------- Feed sections & cards ---------- */
+.sh-section { border-bottom: 2px solid $orange-soft; padding-bottom: 0.3rem; margin-top: 2rem; }
+.quarto-grid-item.card {
+  border: 1px solid #ececec; border-top: 4px solid $orange; border-radius: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.quarto-grid-item.card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(31, 78, 121, 0.12); }
+#listing-watch-feed .quarto-grid-item.card, #watch-feed .quarto-grid-item.card { border-top-color: $blue; }
+.navbar-logo { width: 30px; height: 30px; }

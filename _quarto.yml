@@ -5,7 +5,9 @@ website:
   title: "Sunny Horizon"
   description: "The economic modelling of future energy"
   site-url: "https://timothyschultz1996.github.io"
+  favicon: assets/sun.svg
   navbar:
+    logo: assets/sun.svg
     right:
       - text: "Posts"
         href: index.qmd
