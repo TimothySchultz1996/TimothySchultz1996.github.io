@@ -1,0 +1,14 @@
+---
+title: "Posts"
+subtitle: "Longer analysis on forecasting, market design and energy policy"
+listing:
+  contents: posts
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  fields: [image, date, title, subtitle, categories, reading-time]
+  categories: true
+  feed: false
+page-layout: full
+title-block-banner: false
+---

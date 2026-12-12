@@ -10,7 +10,7 @@ website:
     logo: assets/sun.svg
     right:
       - text: "Posts"
-        href: index.qmd
+        href: posts.qmd
       - text: "Monitoring Monday"
         href: watch/index.qmd
       - about.qmd

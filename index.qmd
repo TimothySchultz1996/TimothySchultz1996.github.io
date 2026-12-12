@@ -17,6 +17,7 @@ listing:
     contents: posts
     type: grid
     grid-columns: 3
+    max-items: 3
     sort: "date desc"
     fields: [image, date, title, subtitle, categories, reading-time]
     categories: false
@@ -67,6 +68,8 @@ Every Monday: what moved in Swiss and EU electricity markets and climate policy.
 :::
 
 ## Posts {#posts .sh-section}
+
+Longer analysis on forecasting, market design and energy policy. [All posts →](posts.html)
 
 ::: {#posts-feed}
 :::
