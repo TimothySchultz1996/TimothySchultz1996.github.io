@@ -1,0 +1,46 @@
+---
+title: "Monitoring Monday — Week 52, 2026"
+date: 2026-12-21
+description: "Swiss Parliament's winter session closes with a push for 80-year nuclear lifetimes; ACER updates the market coupling algorithms; the EU Parliament's ETS vote slips into 2027"
+---
+
+The last issue of the year. In Bern, the winter session ended with the Council of States backing longer lifetimes for nuclear plants and putting off the big decision on new reserve power plants until mid-2027. In Brussels, ACER approved changes to the algorithms that clear Europe's day-ahead and intraday markets, Germany passed its renewables and grid package, and the European Parliament's vote on ETS reform has moved to early 2027.
+
+## Electricity markets
+
+**Council of States backs running nuclear plants for up to 80 years (CH)**
+In the winter session, which closed on 18 December, the Council of States approved by 29 votes to 12, with 2 abstentions, a committee motion asking that nuclear plants be allowed to run for up to 80 years rather than 60. The Federal Office of Energy's summary puts the cost of a 20-year extension at around CHF 1 billion per reactor, and the Federal Council is asked to propose the legal changes.
+*Why it matters:* Extending existing reactors is far cheaper per kWh than new build and keeps firm winter capacity in the system just as the EU agreement that would secure winter imports has stalled. It also shifts the long-run supply curve that any Swiss price or adequacy model has to assume after the 2030s. [energeiaplus (Swiss Federal Office of Energy)](https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/)
+
+**Reserve power plants: planning money now, the big credit in mid-2027 (CH)**
+The Council of States unanimously approved two supplementary credits totalling CHF 131.3 million for planning new reserve power plants and upgrading the existing one in Monthey (VS). The CHF 2.18 billion commitment credit to build new reserve plants will only be debated in mid-2027, once ElCom's next report on security of supply is available.
+*Why it matters:* Reserve plants are insurance against a winter shortage, paid for by all consumers through the grid tariff. Waiting for ElCom's assessment ties the size of that insurance to an updated view of the risk, which itself depends on whether the electricity agreement survives. [energeiaplus (Swiss Federal Office of Energy)](https://energeiaplus.com/2026/12/18/wintersession-2026-nein-zu-stromabkommen-ja-zu-laengerer-laufzeit-fuer-kernkraftwerke/)
+
+**ACER amends the algorithms that clear Europe's power markets (EU)**
+On 16 December, ACER approved amendments proposed by the power exchanges (NEMOs) to the methodology for the price coupling algorithm, the continuous trading matching algorithm and the intraday auction algorithm, which together clear the EU's day-ahead and intraday electricity markets.
+*Why it matters:* These algorithms decide how cross-border capacity is used and therefore how prices converge between bidding zones. Switzerland is not part of market coupling, so Swiss prices follow the outcome without Swiss bids being optimised in it, which is precisely the gap the electricity agreement was meant to close. [Mondo Visione, relaying ACER](https://mondovisione.com/media-and-resources/news/acer-amends-the-methodology-for-eu-electricity-market-coupling-algorithms-20261216/)
+
+**Commission presses Italy and Slovakia on electricity market design rules (EU)**
+In its December infringements package, the Commission sent reasoned opinions to Italy and Slovakia for not completing the transposition of the EU's reformed electricity market design rules into national law.
+*Why it matters:* The 2024 market design reform pushes long-term contracts (PPAs and two-sided contracts for difference) to dampen price spikes. Italy is one of Switzerland's main trading partners, and how it implements those rules affects the price of power flowing across the southern border. [EU Reporter, relaying the European Commission](https://www.eureporter.co/politics/european-commission/2026/12/18/december-infringements-package-key-decisions-on-energy/)
+
+**Germany passes its renewables reform, grid package and electricity tax cut (EU)**
+On 18 December, the Bundesrat let through the reform of the Renewable Energy Sources Act (EEG) and the grid connection package; the feed-in tariff for small solar installations is kept until 2030, contrary to the original plan. The same day it approved a budget law that cuts the electricity tax for households and firms not already on a reduced rate from 2.05 to 0.1 cents per kWh, the EU minimum.
+*Why it matters:* Germany is Switzerland's largest electricity trading partner. Continued support for rooftop solar deepens the midday price trough in summer, while the tax cut lowers retail prices and slightly raises demand, both of which feed into the prices Switzerland imports. [Bundesrat (Germany)](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html)
+
+## Climate policy
+
+**Update: European Parliament postpones its ETS vote to early 2027 (EU)**
+Last week we expected the plenary vote on ETS reform during the 14–17 December session. In fact, on 9 December a large majority of political groups agreed to postpone it; a Parliament spokesperson said the vote is now expected at the January or February plenary.
+*Why it matters:* With neither the Parliament nor the Council holding a mandate, trilogues on the post-2030 carbon market cannot start before spring 2027. Carbon prices have swung between roughly €81 and €90 per tonne in recent weeks, and prolonged uncertainty about the long-run cap keeps that volatility in the fuel cost of the gas plants that often set European power prices. [S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson)
+
+**Modernisation Fund pays out €2.7 billion of ETS revenue (EU)**
+On 17 December, the Commission and the European Investment Bank announced the disbursement of €2.72 billion in ETS revenues through the Modernisation Fund to ten member states for clean energy investments.
+*Why it matters:* The fund recycles carbon-market revenue into grids, renewables and efficiency in lower-income member states. The ETS works through two channels, a price signal and a revenue stream, and the second one finances part of the grid build-out that the first one makes necessary. [European Commission, DG Energy](https://energy.ec.europa.eu/news_en)
+
+## Coming up
+
+- **European Parliament** plenary vote on ETS reform, now expected in January or February 2027.
+- **EU Council** returns to its own ETS position under the incoming presidency.
+- **Swiss National Council** takes up the electricity agreement in 2027, after the Council of States' rejection.
+- **Reserve power plants:** the CHF 2.18 billion credit returns to Parliament in mid-2027, after ElCom's security of supply report.
