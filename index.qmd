@@ -52,7 +52,7 @@ listing:
 </svg>
   <h1 class="sh-hero-title">Sunny Horizon</h1>
   <p class="sh-hero-tagline">The economic modelling of future energy</p>
-  <p class="sh-hero-intro">Notes on electricity markets, forecasting and energy policy in Switzerland and Europe, by Timothy Schultz.</p>
+  <p class="sh-hero-intro">Notes on electricity markets, forecasting, renewables, energy finance and policy in Switzerland and Europe, by Timothy Schultz.</p>
   <div class="sh-hero-links">
     <a class="sh-btn sh-btn-primary" href="watch/index.html">Monitoring Monday</a>
     <a class="sh-btn" href="#posts">Latest posts</a>
@@ -62,7 +62,7 @@ listing:
 
 ## Monitoring Monday {#monday .sh-section}
 
-Every Monday: what moved in Swiss and EU electricity markets and climate policy. [All issues →](watch/index.html)
+Every Monday: what moved in electricity markets, renewables and subsidies, energy investment and climate policy across Switzerland, France, Luxembourg and the EU. [All issues →](watch/index.html)
 
 ::: {#watch-feed}
 :::
