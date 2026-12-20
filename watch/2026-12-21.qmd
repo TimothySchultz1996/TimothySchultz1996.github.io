@@ -1,10 +1,10 @@
 ---
 title: "Monitoring Monday — Week 52, 2026"
 date: 2026-12-21
-description: "Swiss Parliament's winter session closes with a push for 80-year nuclear lifetimes; ACER updates the market coupling algorithms; the EU Parliament's ETS vote slips into 2027"
+description: "France cancels its 2006–2010 solar contracts; the Swiss Parliament's winter session closes with a push for 80-year nuclear lifetimes; the EU Parliament's ETS vote slips into 2027"
 ---
 
-The last issue of the year. In Bern, the winter session ended with the Council of States backing longer lifetimes for nuclear plants and putting off the big decision on new reserve power plants until mid-2027. In Brussels, ACER approved changes to the algorithms that clear Europe's day-ahead and intraday markets, Germany passed its renewables and grid package, and the European Parliament's vote on ETS reform has moved to early 2027.
+The last issue of the year. France's 2027 budget ends some 222,000 old solar contracts early, Luxembourg extends its electricity subsidy for households, and in Bern the Council of States backed longer lifetimes for nuclear plants while putting off the big decision on new reserve power plants until mid-2027. In Brussels, ACER approved changes to the algorithms that clear Europe's day-ahead and intraday markets, and the European Parliament's vote on ETS reform has moved to early 2027.
 
 ## Electricity markets
 
@@ -24,9 +24,29 @@ On 16 December, ACER approved amendments proposed by the power exchanges (NEMOs)
 In its December infringements package, the Commission sent reasoned opinions to Italy and Slovakia for not completing the transposition of the EU's reformed electricity market design rules into national law.
 *Why it matters:* The 2024 market design reform pushes long-term contracts (PPAs and two-sided contracts for difference) to dampen price spikes. Italy is one of Switzerland's main trading partners, and how it implements those rules affects the price of power flowing across the southern border. [EU Reporter, relaying the European Commission](https://www.eureporter.co/politics/european-commission/2026/12/18/december-infringements-package-key-decisions-on-energy/)
 
+**Luxembourg extends its household electricity subsidy through 2027 (LU)**
+On 16 December, the Chamber of Deputies unanimously approved the extension of the state's energy price support. Households using less than 25,000 kWh a year will receive 4 cents per kWh of electricity throughout 2027, at a budgeted cost of €45 million, alongside continued aid for gas and heating oil.
+*Why it matters:* A flat subsidy per kWh lowers the marginal price of consumption and pays most to those who use most, so it is a blunt way to protect low-income households. It also weakens the incentive to save or shift demand, although supporting gas and heating oil at the same time limits any gain for heat pumps. [Le Quotidien](https://www.lequotidien.lu/politique-societe/la-chambre-enterine-la-prolongation-des-aides-energetiques/1689453)
+
+## Renewables and subsidies
+
+**France ends its 2006–2010 solar contracts early (FR)**
+The 2027 budget, definitively adopted on 18 December without a vote under Article 49.3, terminates about 222,000 legacy feed-in contracts in mainland France: by 1 February 2027 for installations of 500 kWp or more, 1 July from 100 to 500 kWp, and 1 November below 100 kWp. The smallest can sign a new contract capped at €100/MWh, farms get a partial shield, and other installations move to market sales. The Constitutional Council still has to review the budget. [Gossement Avocats](https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-lassemblee-nationale-adopte-definitivement-la-loi-de-finances-pour-2027-le-point-sur-larticle-1/), [LCP](https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d)
+*Why it matters:* These plants supplied 5% of French solar output in 2025 but took 60% of public support for the sector, about €1.8 billion a year, and the government hopes to recover around €1 billion. The saving has a price: rewriting signed contracts adds a regulatory risk premium to the cost of capital of future projects. The timing is delicate, as SolarPower Europe expects EU installations to fall 12% in 2027 after a record 69.2 GW this year. [AFP via Connaissance des Énergies](https://www.connaissancedesenergies.org/afp/budget-pourquoi-un-amendement-sur-le-solaire-cristalliste-les-critiques-notamment-des-agriculteurs-261214), [SolarPower Europe](https://www.solarpowereurope.org/press-releases/new-report-eu-solar-breaks-generation-and-installation-records-easing-the-impact-of-europe-s-energy-crisis)
+
 **Germany passes its renewables reform, grid package and electricity tax cut (EU)**
 On 18 December, the Bundesrat let through the reform of the Renewable Energy Sources Act (EEG) and the grid connection package; the feed-in tariff for small solar installations is kept until 2030, contrary to the original plan. The same day it approved a budget law that cuts the electricity tax for households and firms not already on a reduced rate from 2.05 to 0.1 cents per kWh, the EU minimum.
 *Why it matters:* Germany is Switzerland's largest electricity trading partner. Continued support for rooftop solar deepens the midday price trough in summer, while the tax cut lowers retail prices and slightly raises demand, both of which feed into the prices Switzerland imports. [Bundesrat (Germany)](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html)
+
+## Investment and finance
+
+**NW raises over €225 million for batteries in France and Finland (FR)**
+French storage developer NW has secured more than €225 million in green project finance from the Crédit Agricole and BPCE groups. Signed on 27 November and reported this week, it covers 400 battery units, split equally between France and Finland, with about 460 MW of power and 1.1 GWh of storage.
+*Why it matters:* Batteries earn their return from price spreads and balancing services rather than a guaranteed tariff, so bank lending on this scale suggests lenders are growing comfortable with that revenue risk. More storage should in turn narrow the spreads it lives on, which investors have to price in. [Battery Tech Association](https://batterytechassociation.org/nw-secures-over-e225-million-in-green-financing-from-credit-agricole-and-bpce-energeco/)
+
+**Modernisation Fund pays out €2.7 billion of ETS revenue (EU)**
+On 17 December, the Commission and the European Investment Bank announced the disbursement of €2.72 billion in ETS revenues through the Modernisation Fund to ten member states, for 36 energy investments. Romania (€981 million), Poland (€650 million) and Czechia (€523 million) receive the most.
+*Why it matters:* The fund recycles carbon-market revenue into grids, renewables and efficiency in lower-income member states. The ETS works through two channels, a price signal and a revenue stream, and the second one finances part of the grid build-out that the first one makes necessary. [Lovguiden, relaying the European Commission](https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-17-modernisation-fund-disburses-2-7-billion-to-energy-projects-in-10-eu-countries)
 
 ## Climate policy
 
@@ -34,12 +54,9 @@ On 18 December, the Bundesrat let through the reform of the Renewable Energy Sou
 Last week we expected the plenary vote on ETS reform during the 14–17 December session. In fact, on 9 December a large majority of political groups agreed to postpone it; a Parliament spokesperson said the vote is now expected at the January or February plenary.
 *Why it matters:* With neither the Parliament nor the Council holding a mandate, trilogues on the post-2030 carbon market cannot start before spring 2027. Carbon prices have swung between roughly €81 and €90 per tonne in recent weeks, and prolonged uncertainty about the long-run cap keeps that volatility in the fuel cost of the gas plants that often set European power prices. [S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson)
 
-**Modernisation Fund pays out €2.7 billion of ETS revenue (EU)**
-On 17 December, the Commission and the European Investment Bank announced the disbursement of €2.72 billion in ETS revenues through the Modernisation Fund to ten member states for clean energy investments.
-*Why it matters:* The fund recycles carbon-market revenue into grids, renewables and efficiency in lower-income member states. The ETS works through two channels, a price signal and a revenue stream, and the second one finances part of the grid build-out that the first one makes necessary. [European Commission, DG Energy](https://energy.ec.europa.eu/news_en)
-
 ## Coming up
 
+- **French Constitutional Council** reviews the 2027 budget; if the solar article stands, the first contracts end by 1 February 2027.
 - **European Parliament** plenary vote on ETS reform, now expected in January or February 2027.
 - **EU Council** returns to its own ETS position under the incoming presidency.
 - **Swiss National Council** takes up the electricity agreement in 2027, after the Council of States' rejection.
