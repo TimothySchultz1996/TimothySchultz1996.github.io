@@ -1,0 +1,133 @@
+---
+title: "Solar's worst enemy is more solar"
+subtitle: "Why each new solar panel earns less than the last, and what that means in Switzerland"
+date: 2026-12-28
+categories: [solar, electricity markets, prices]
+draft: true
+jupyter: python3
+---
+
+::: {.callout-warning appearance="simple"}
+**Draft.** The text in [square brackets] is a placeholder for what the charts actually show. Fill it in from the figures before publishing, and remove this box.
+:::
+
+My [first post](../2026-12-10-residual-load/index.qmd) looked at what solar does to the *quantity* of electricity the rest of the system has to supply. This one looks at what it does to *prices*, and through them to the revenue of the solar plants themselves.
+
+## A solar plant doesn't earn the average price
+
+A wholesale power price is set every hour. A solar plant only sells in the hours when the sun shines, so what matters for its revenue is not the average price over the year but the average price *in the hours it produces*, weighted by how much it produces. That is the **capture price**. Dividing it by the plain average price gives the **capture rate**:
+
+$$
+\text{Capture rate} = \frac{\displaystyle \sum_t p_t \, q_t \Big/ \sum_t q_t}{\displaystyle \frac{1}{T}\sum_t p_t}
+$$
+
+where the price in hour $t$ is weighted by solar output in that hour. A capture rate of 1 means solar earns exactly the average price; anything below 1 means it earns less.
+
+## Why it falls as solar grows
+
+Solar plants all produce at the same time. When enough of them are built, the midday hours are flooded with cheap power and the price in exactly those hours falls. Every new plant pushes down the price that it, and every existing plant, receives. That is *cannibalisation*: the technology competes mainly with itself.
+
+```{python}
+#| label: setup
+#| include: false
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+BLUE, BLUE_LIGHT, ORANGE, GRAY = "#1f4e79", "#7fa7cc", "#d9822b", "#6b6b6b"
+
+path = Path("../../data/prices_solar.csv")
+df = pd.read_csv(path, index_col="timestamp")
+df.index = pd.to_datetime(df.index, utc=True).tz_convert("Europe/Zurich")
+df["year"] = df.index.year
+df["hour"] = df.index.hour
+df["month"] = df.index.month
+
+def style(ax):
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.grid(axis="y", color="#e5e5e5", linewidth=0.8)
+    ax.set_axisbelow(True)
+```
+
+```{python}
+#| label: fig-profile
+#| fig-cap: "Average Swiss day-ahead price by hour of day, June to August. Source: ENTSO-E Transparency Platform."
+years = sorted(df["year"].unique())
+first, last = years[0], years[-1]
+summer = df[df["month"].isin([6, 7, 8])]
+profile = summer.groupby(["year", "hour"])["price_ch"].mean().unstack(0)
+
+fig, ax = plt.subplots(figsize=(8, 4.2))
+ax.plot(profile.index, profile[first], color=GRAY, lw=2, label=f"Summer {first}")
+ax.plot(profile.index, profile[last], color=ORANGE, lw=2.5, label=f"Summer {last}")
+ax.set_xticks(range(0, 24, 3))
+ax.set_xlabel("Hour of day")
+ax.set_ylabel("EUR/MWh")
+style(ax)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=2)
+plt.tight_layout()
+plt.show()
+```
+
+[Describe the shape: does a midday dip appear or deepen between the two summers? How large is the gap between midday and the evening peak?]
+
+## The capture rate year by year
+
+```{python}
+#| label: fig-capture
+#| fig-cap: "Capture rate of solar, Switzerland and Germany. Years with more than 20% missing solar data are left out. Source: ENTSO-E Transparency Platform."
+def capture_rate(g, price, solar, max_missing=0.2):
+    sub = g[[price, solar]]
+    if sub[solar].isna().mean() > max_missing or sub[price].isna().mean() > max_missing:
+        return np.nan
+    sub = sub.dropna()
+    q = sub[solar].clip(lower=0)
+    return (sub[price] * q).sum() / q.sum() / sub[price].mean()
+
+rates = pd.DataFrame({
+    "Switzerland": df.groupby("year").apply(capture_rate, "price_ch", "solar_ch"),
+    "Germany": df.groupby("year").apply(capture_rate, "price_de", "solar_de"),
+})
+
+fig, ax = plt.subplots(figsize=(8, 4.2))
+ax.axhline(1, color=GRAY, lw=1, ls="--")
+ax.plot(rates.index, rates["Germany"], color=BLUE_LIGHT, lw=2, marker="o", label="Germany")
+ax.plot(rates.index, rates["Switzerland"], color=BLUE, lw=2.5, marker="o", label="Switzerland")
+ax.axvspan(2020.5, 2023.5, color=ORANGE, alpha=0.12, lw=0)
+ax.text(2022, ax.get_ylim()[0], "gas crisis", ha="center", va="bottom", color=ORANGE, fontsize=9)
+ax.set_xticks(rates.index)
+ax.set_ylabel("Capture rate")
+style(ax)
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=2)
+plt.tight_layout()
+plt.show()
+
+rates.round(3)
+```
+
+[Describe the trend in the Swiss capture rate, and how closely it follows the German one.]
+
+**A caution about 2021 to 2023.** Those years were dominated by the gas crisis. Prices rose and swung so much that the capture rate moved for reasons that have little to do with solar build-out. A fall across those years is not all cannibalisation, and the cleanest comparison is between years before and after the crisis.
+
+## Why lenders care
+
+A solar project is mostly financed up front and repaid from what it earns over 20 to 30 years. Lenders size the debt on expected revenue, which is the capture price times output, not the average price times output. A falling capture rate means less debt for the same plant, a larger equity share, and a higher cost of capital, so cannibalisation slows investment even when panels keep getting cheaper.
+
+## The Swiss twist
+
+Switzerland is a small market that trades heavily with its neighbours, so the price in Swiss midday hours may be set as much by German solar as by Swiss panels. If so, Swiss solar faces a cannibalisation problem it did not create, imported through the interconnectors. [Check against the capture-rate chart: does the Swiss rate track the German one?]
+
+Two Swiss features pull the other way:
+
+- **Hydro storage.** Reservoirs and pumped storage can hold back output in sunny hours and release it in the evening, which props up midday prices and lifts the capture rate.
+- **Alpine and façade solar.** Panels in the mountains produce relatively more in winter, when prices are higher, and vertical installations produce more in the morning and evening. Both earn above the typical rooftop profile.
+
+## What pushes back in general
+
+Cannibalisation is not a law of nature. Batteries shift solar output into the evening; flexible demand such as heat pumps and electric cars can move into the sunny hours; exports carry surplus abroad; and support schemes, such as Switzerland's investment grants, shield investors from part of the price risk. How fast these grow relative to solar decides whether the capture rate stabilises or keeps falling.
+
+---
+
+*Data: ENTSO-E Transparency Platform, day-ahead prices and actual solar generation for Switzerland (CH) and Germany–Luxembourg (DE-LU), hourly averages. Code for this post is in the [repository](https://github.com/TimothySchultz1996/timothyschultz1996.github.io).*

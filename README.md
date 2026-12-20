@@ -20,3 +20,15 @@ quarto preview
 ## Monitoring Monday
 
 Weekly issues of Monitoring Monday (the regulatory watch) live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.
+
+## Data for the solar post
+
+`scripts/fetch_entsoe.py` downloads Swiss and German day-ahead prices and solar generation from the ENTSO-E Transparency Platform into `data/prices_solar.csv`. It needs a personal ENTSO-E API token:
+
+```powershell
+pip install -r scripts/requirements-data.txt
+$env:ENTSOE_API_KEY = "your-token-here"
+python scripts/fetch_entsoe.py
+```
+
+Commit `data/prices_solar.csv` afterwards so the site can build the charts.
