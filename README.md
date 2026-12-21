@@ -19,4 +19,4 @@ quarto preview
 
 ## Monitoring Monday
 
-Weekly issues of Monitoring Monday (the energy watch: electricity markets, renewables and subsidies, investment and finance, climate policy; Switzerland, France, Luxembourg and the EU) live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.
+Weekly issues of Monitoring Monday (the energy watch: electricity markets, renewables and subsidies, investment and finance, climate policy; Switzerland and the EU) live in `watch/YYYY-MM-DD.qmd` (date = the Monday of publication) and are listed on `watch/index.qmd`. Issues are drafted by a scheduled task on Sunday evening and opened as a pull request; merging the PR publishes the issue.

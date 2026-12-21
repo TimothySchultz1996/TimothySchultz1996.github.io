@@ -1,6 +1,6 @@
 ---
 title: "Monitoring Monday"
-subtitle: "Electricity markets, renewables, energy finance and climate policy in Switzerland, France, Luxembourg and the EU, every Monday"
+subtitle: "Electricity markets, renewables, energy finance and climate policy in Switzerland and the EU, every Monday"
 listing:
   contents: "20*.qmd"
   sort: "date desc"
@@ -13,6 +13,6 @@ page-layout: full
 title-block-banner: false
 ---
 
-A weekly digest of what moved in European energy, with four focus areas: Switzerland, France, Luxembourg and the EU institutions in Brussels. Each issue covers electricity markets and regulation, renewables and their support schemes (tenders, contracts for difference, remuneration rules, state aid), investment and finance (deals, fund raises, PPA prices, green bonds, EIB lending), and climate policy where it matters for the power sector. Each item links to its source and notes why it matters from an economic point of view.
+A weekly digest of what moved in European energy, with two focus areas: Switzerland and the EU institutions in Brussels. Other European countries appear when a story matters at European level or for Switzerland. Each issue covers electricity markets and regulation, renewables and their support schemes (tenders, contracts for difference, remuneration rules, state aid), investment and finance (deals, fund raises, PPA prices, green bonds, EIB lending), and climate policy where it matters for the power sector. Each item links to its source and notes why it matters from an economic point of view.
 
-Sources are primary first: ElCom, the Swiss Federal Office of Energy, Swissgrid and the Federal Parliament in Switzerland; the regulator CRE, the energy ministry and RTE in France; the regulator ILR, Creos and the Luxembourg Green Exchange in Luxembourg; and the European Commission, ACER, ENTSO-E and the European Investment Bank at EU level, alongside specialist, financial and general press. Subscribe via the RSS feed above. New issues appear every Monday.
+Sources are primary first: ElCom, the Swiss Federal Office of Energy, Swissgrid and the Federal Parliament in Switzerland, and the European Commission, ACER, ENTSO-E and the European Investment Bank at EU level, alongside specialist, financial and general press. Subscribe via the RSS feed above. New issues appear every Monday.

@@ -62,7 +62,7 @@ listing:
 
 ## Monitoring Monday {#monday .sh-section}
 
-Every Monday: what moved in electricity markets, renewables and subsidies, energy investment and climate policy across Switzerland, France, Luxembourg and the EU. [All issues →](watch/index.html)
+Every Monday: what moved in electricity markets, renewables and subsidies, energy investment and climate policy in Switzerland and the EU. [All issues →](watch/index.html)
 
 ::: {#watch-feed}
 :::
